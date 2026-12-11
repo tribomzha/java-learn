@@ -20,7 +20,15 @@ public class App {
         String normalizedTaskName =
                 StringUtils.normalizeSpace(taskName);
 
-        String outputInfo = (border + "\n" + appName + "\n" + border + "\n" + "Application version: " + appVerText + "\n" + "Java version: " + javaVerText + "\n" + "Task name: " + normalizedTaskName + "\n" + "Status: " + taskStatus + "\n" + border);
+        String outputInfo = (
+                border + "\n" +
+                appName + "\n" +
+                border + "\n" +
+                "Application version: " + appVerText + "\n" +
+                "Java version: " + javaVerText + "\n" +
+                "Task name: " + normalizedTaskName + "\n" +
+                "Status: " + taskStatus + "\n" +
+                 border);
 
         System.out.println(outputInfo);
     }

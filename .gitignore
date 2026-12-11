@@ -15,7 +15,7 @@ out/
 Thumbs.db
 
 # Temporary files
-lesson-01/manual/META-INF/
+manual/META-INF/
 
 # Logs
 *.log
