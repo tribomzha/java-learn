@@ -1,0 +1,21 @@
+# Java
+*.class
+*.jar
+
+# Maven
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# Temporary files
+lesson-01/manual/META-INF/
+
+# Logs
+*.log
