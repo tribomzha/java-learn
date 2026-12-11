@@ -1,5 +1,5 @@
 
-package com.example;
+package ru.ivan.learning;
 
 import org.apache.commons.lang3.StringUtils;
 
